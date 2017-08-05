@@ -70,7 +70,7 @@ $(document).ready(function () {
     * **result** (*Boolean*) - the result of the dialog returns boolean - true for yes, false otherwise
 
 ### Prompt Function
-Here is an example code to display a confirm dialog:<br />
+Here is an example code to display a prompt dialog:<br />
 ```javascript
 $(document).ready(function () {
     var myDialog = new MaterializeDialog();
