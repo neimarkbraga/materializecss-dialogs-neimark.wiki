@@ -1,5 +1,5 @@
-# materializecss-dialogs-neimark
-A plugin that displays dialog similar to javascript's alert(), confirm(), and prompt().
+# materializecss-dialogs-neimark.js
+A js plugin that displays dialog similar to javascript's alert(), confirm(), and prompt().
 Dialogs are displayed in form of modal of MaterializeCss, which means this plugin is dependent to MaterialaizeCss.
 <br /><br />
 download the materializecss-dialogs-neimark.js in (https://github.com/neimarkbraga/materializecss-dialogs-neimark)
